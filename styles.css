@@ -1,0 +1,41 @@
+.link-manager {
+    background: linear-gradient(to right, #ff7e5f, #feb47b);
+    padding: 20px;
+}
+
+.link-manager form {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+.link-manager input[type="text"], .link-manager input[type="url"], .link-manager button {
+    padding: 10px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.link-card {
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    margin: 10px 0;
+    padding: 15px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.link-card:hover {
+    transform: scale(1.02);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+@media (max-width: 600px) {
+    .link-manager {
+        padding: 10px;
+    }
+    .link-manager input[type="text"], .link-manager input[type="url"], .link-manager button {
+        font-size: 14px;
+    }
+}
